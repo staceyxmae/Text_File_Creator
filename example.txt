@@ -1,0 +1,1 @@
+& C:/Users/Stace/AppData/Local/Python/pythoncore-3.14-64/python.exe c:/Users/Stace/Projects/Text_File_Creator/file_creator.py created this fileFavorite color: & C:/Users/Stace/AppData/Local/Python/pythoncore-3.14-64/python.exe c:/Users/Stace/Projects/Text_File_Creator/file_creator.py
